@@ -95,3 +95,11 @@ Banking_Risk_Analysis/
 
 ## Conclusion
 This project demonstrates an end-to-end data analysis workflow using Python, MySQL, and Excel. It helps identify loan default patterns and provides useful insights to support banking risk analysis and decision-making.
+
+## Dashboard Preview
+
+### Dashboard – Part 1
+![Dashboard Part 1](Dashboard_Part1.png)
+
+### Dashboard – Part 2
+![Dashboard Part 2](Dashboard_Part2.png)
